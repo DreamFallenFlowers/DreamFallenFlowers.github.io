@@ -43,16 +43,6 @@
       "link": ""
     },
     {
-      "id": "update-2026-11-29-cameralogbench",
-      "date": "2026-11-29",
-      "date_label": "11月29日",
-      "category": "work",
-      "category_label": "🔥 成果发布",
-      "title": "联合影视飓风推出多模态实拍评测基准 CameraLogBench",
-      "summary": "基于 20 款摄影设备 330 段实拍 Log 素材评测 13 个主流多模态模型，论文、GitHub 代码、HuggingFace 数据集与在线实时排行榜全面公开。",
-      "link": "https://tech.ysjf.com/mediastormbench/"
-    },
-    {
       "id": "update-2026-11-28-yuheng-discussion",
       "date": "2026-11-28",
       "date_label": "11月28日",

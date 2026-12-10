@@ -1,59 +1,144 @@
 {
-  "updated_at": "2026-12-10",
-  "note": "本文件由「具身同行」QQ 群机器人「大肥鱼」自动捕捉包含『我们的工作』的群友宣传并同步更新；管理员可在群内一句『撤下工作 编号』随时管理。",
+  "updated_at": "2026-12-11",
+  "note": "收录「具身同行」QQ 群友分享的论文、开源模型、工具平台、硬件真机、教程资料与竞赛方案；大肥鱼自动捕捉含「我们的工作」的宣传并同步上墙。",
   "works": [
     {
-      "id": "onesteer",
-      "work_code": "CW2026120701",
-      "title": "OneSteer",
-      "subtitle": "一步扩散人形全身控制器：兼顾通用运动跟踪与测试时可操控性",
-      "authors": "社区收录示例（arXiv 2610.41354）",
-      "org": "EmbodiedPeer 专栏展示样例",
-      "domain": "humanoid",
+      "id": "phoenix-mwa",
+      "work_code": "CW2026102401",
+      "work_type": "model",
+      "title": "Phoenix-MWA",
+      "subtitle": "面向真机的世界-动作基础模型与预训练/后训练/RTC 部署全栈开源",
+      "authors": ".紅日. · 国科大赵冬斌老师课题组 / Anyverse-Dynamics",
+      "org": "国科大 · Anyverse-Dynamics",
+      "domain": "world-model",
       "year": 2026,
-      "venue": "arXiv 2026",
+      "venue": "Open Source · 115+ ★",
       "open_source": true,
-      "is_seed_example": true,
-      "tldr": "将一步扩散全身运动跟踪与测试时可微任务代价引导结合，在冻结权重下通过输入噪声优化与身体组参考掩码实现低矮通过、越障等全身操控，已在仿真和 Unitree G1 真机验证。",
+      "tldr": "面向真机部署的 World-Action 基础模型（MWA），陆续开源数据管线、Encoder 训练、预训练、后训练与 RTC 实时部署全栈代码，主打「预训练平权」。",
       "highlights": [
-        "一步扩散策略兼顾高频实时控制与多模态动作表达能力",
-        "无需重训即可在测试时利用可微代价引导全身轨迹",
-        "仿真与 Unitree G1 真机均完成低矮钻行、越障等任务验证"
+        "完整覆盖数据管线、Encoder 训练（encoder / prometheus 分支）、预训练、后训练与 RTC 真机部署",
+        "GitHub 已获 115+ Stars，并附带完整项目展示页与真机演示视频",
+        "社区公众号「具身同行」已发布专题深度解读文章"
       ],
-      "promo_quote": "（展示样例）群友发『我们的工作 + 论文/项目链接』后，大肥鱼会自动生成同类作品卡片并同步上墙，同时生成专属分享链接！",
-      "submitted_by": "梦落花",
-      "submitted_at": "2026-12-07",
-      "tags": ["人形机器人", "全身控制", "扩散策略", "Unitree G1"],
+      "promo_quote": "欢迎关注我们的工作呀！数据管线 / 预训练 / 后训练 / RTC 部署的代码都会开源，我们要预训练平权。",
+      "submitted_by": ".紅日.",
+      "submitted_at": "2026-10-24",
+      "tags": ["世界模型", "WAM", "真机部署", "全栈开源"],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/abs/2610.41354" }
+        { "label": "GitHub", "url": "https://github.com/Anyverse-Dynamics/Phoenix-MWA" },
+        { "label": "Project", "url": "https://openphoenix-team.github.io/Phoenix-pages/" }
       ]
     },
     {
-      "id": "worldvla",
-      "work_code": "CW2026120702",
-      "title": "WorldVLA",
-      "subtitle": "统一自回归世界-动作模型：联合预测未来视觉与机器人动作",
-      "authors": "社区收录示例（EAI Wiki 联动样例）",
-      "org": "EmbodiedPeer 专栏展示样例",
-      "domain": "world-model",
-      "year": 2025,
-      "venue": "arXiv 2025",
+      "id": "adapolicy",
+      "work_code": "CW2026102801",
+      "work_type": "open_source",
+      "title": "AdaPolicy",
+      "subtitle": "基于下一动作块预测的动作驱动前瞻机器人策略（VLA 精细操作）",
+      "authors": "h0rizon (teee000)",
+      "org": "社区成员原创开源",
+      "domain": "vla",
+      "year": 2026,
+      "venue": "Open Source · 24 ★",
       "open_source": true,
-      "is_seed_example": true,
-      "tldr": "在同一自回归骨干内联合预测未来图像与机器人动作，让世界模型帮助动作理解物理规律、动作反向增强视觉理解，并用注意力掩码缓解动作序列的自回归误差累积。",
+      "tldr": "Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction：群友自研并开源的 VLA 精细操作策略模型，在双插类精细真机操作任务上完成实机验证。",
       "highlights": [
-        "统一图像与动作 token 空间，探索世界模型与 VLA 策略协同训练",
-        "采用结构化注意力掩码降低长序列动作自回归误差累积",
-        "已与 EAI Wiki 词条深度联动，支持一键跳转阅读局限与对比分析"
+        "以动作驱动的前瞻机制结合 Next-Chunk Prediction 提升精细操作稳定性",
+        "群内放出真机精细操作实拍演示并直接开源完整模型代码",
+        "支持社区复现与二次魔改，欢迎 Star 与 Issue 交流"
       ],
-      "promo_quote": "（展示样例）已收录进 EAI Wiki 的群友工作会自动亮起「EAI Wiki 联动」蓝色徽章，形成双站导流。",
-      "submitted_by": "大肥鱼",
-      "submitted_at": "2026-12-07",
-      "tags": ["VLA", "世界模型", "自回归", "操作"],
-      "wiki_entry_id": "worldvla",
+      "promo_quote": "之前录的 VLA 精细操作的，自己搭的模型，刚开源😂 uu 们求一下 star！",
+      "submitted_by": "h0rizon",
+      "submitted_at": "2026-10-28",
+      "tags": ["VLA", "精细操作", "Next-Chunk", "开源模型"],
+      "wiki_entry_id": "",
       "links": [
-        { "label": "EAI Wiki", "url": "https://dreamfallenflowers.github.io/eai-wiki/#/entry/worldvla" }
+        { "label": "GitHub", "url": "https://github.com/teee000/AdaPolicy" }
+      ]
+    },
+    {
+      "id": "awesome-embodied-agents",
+      "work_code": "CW2026101201",
+      "work_type": "guide",
+      "title": "Awesome Embodied Agents",
+      "subtitle": "具身 Agent 论文调研集合与交互式文献库：规划、记忆与自我改进",
+      "authors": "hurica (hongboduan)",
+      "org": "社区成员原创整理",
+      "domain": "data-eval",
+      "year": 2026,
+      "venue": "Survey & Library",
+      "open_source": true,
+      "tldr": "围绕具身智能体的规划（Planning）、记忆（Memory）与自我改进（Self-Improvement）三大主线系统梳理前沿论文，配套可在线检索的交互式文献库站点。",
+      "highlights": [
+        "按规划、记忆、自我改进结构化分类，方便快速建立具身 Agent 研究脉络",
+        "提供在线交互式文献库页面与 GitHub 仓库持续更新",
+        "已作为精选调研发表于「具身同行」微信公众号"
+      ],
+      "promo_quote": "聚焦规划、记忆与自我改进的具身 Agent 论文调研集合，配套在线文献库方便查阅。",
+      "submitted_by": "hurica",
+      "submitted_at": "2026-10-12",
+      "tags": ["具身Agent", "文献库", "规划与记忆", "开源调研"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Library", "url": "https://hongboduan.github.io/awesome-embodied-agents/#library" },
+        { "label": "GitHub", "url": "https://github.com/hongboduan/awesome-embodied-agents" }
+      ]
+    },
+    {
+      "id": "eai-wiki",
+      "work_code": "CW2026111101",
+      "work_type": "platform",
+      "title": "EAI Wiki · 具身智能开放知识库",
+      "subtitle": "覆盖 7 大领域、32 条技术路线与 56+ 深度词条的社区知识图谱",
+      "authors": "梦落花 & 具身同行社区共建者",
+      "org": "具身同行 · EmbodiedPeer",
+      "domain": "data-eval",
+      "year": 2026,
+      "venue": "Community Platform",
+      "open_source": true,
+      "tldr": "由社区共同维护的具身智能结构化知识库，按导航、操作、移动操作、硬件、控制、仿真器、数据与评测七大领域组织核心论文、系统与评测基准，支持 QQ 群大肥鱼一键检索与起草 PR。",
+      "highlights": [
+        "7 大领域 / 32 条技术路线 / 56+ 篇带实验边界与局限说明的结构化词条",
+        "内置知识网络图谱与 CI 内容一致性自动校验门禁",
+        "已与 QQ 群助手大肥鱼深度打通，支持自然语言检索与一键收录提 PR"
+      ],
+      "promo_quote": "知识不是孤岛，一起把它写下去——群里发「收录wiki 链接」即可自动起草校验并提 PR。",
+      "submitted_by": "梦落花",
+      "submitted_at": "2026-11-11",
+      "tags": ["知识库", "知识图谱", "社区共创", "开源平台"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Website", "url": "https://dreamfallenflowers.github.io/eai-wiki/" },
+        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/eai-wiki" }
+      ]
+    },
+    {
+      "id": "embodied-redblack",
+      "work_code": "CW2026111701",
+      "work_type": "platform",
+      "title": "具身红黑榜 · Embodied Rank",
+      "subtitle": "具身智能与机器人公司匿名评价平台（薪资 / 氛围 / 成长）",
+      "authors": "梦落花 & 具身同行社区成员",
+      "org": "具身同行 · EmbodiedPeer",
+      "domain": "hardware",
+      "year": 2026,
+      "venue": "Community Platform",
+      "open_source": true,
+      "tldr": "面向具身智能硕博与工程师的匿名企业评价站点，按薪资待遇、工作氛围与个人成长三项 5 分制记录真实经历，好评与差评都保留理由。",
+      "highlights": [
+        "默认匿名提交，真实呈现具身机器人行业求职与实习的一手体验",
+        "支持按公司检索、多维度评分对比与社区透明审校",
+        "与具身同行主门户及 EAI Wiki 互联互通"
+      ],
+      "promo_quote": "匿名经验，公开讨论。不替公司下结论，只把真实经历摆上桌。",
+      "submitted_by": "梦落花",
+      "submitted_at": "2026-11-17",
+      "tags": ["红黑榜", "求职避坑", "行业透明", "社区平台"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Website", "url": "https://dreamfallenflowers.github.io/embodied-redblack/" },
+        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/embodied-redblack" }
       ]
     }
   ]

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>具身同行 · EmbodiedPeer — 一线具身智能研究者的开放同行网络</title>
-  <meta name="description" content="具身同行（EmbodiedPeer）是由一线具身智能研究者共建的开放社区：群友「我们的工作」新作展厅、EAI Wiki 知识库、具身红黑榜、每日具身简报与 AI 助手大肥鱼。">
+  <meta name="description" content="具身同行（EmbodiedPeer）是由一线具身智能研究者共建的开放社区：群友「我们的工作」展厅、社区动态、EAI Wiki 知识库、具身红黑榜与 AI 助手大肥鱼。">
   <meta name="theme-color" content="#141413">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="具身同行 · EmbodiedPeer">
   <meta property="og:title" content="具身同行 · EmbodiedPeer — 具身智能开放研究社区">
-  <meta property="og:description" content="收录群友一线「我们的工作」、EAI Wiki 知识图谱、具身红黑榜与每日具身前沿简报。">
+  <meta property="og:description" content="收录群友一线「我们的工作」（论文/开源/硬件/工具/竞赛）、社区动态、EAI Wiki 知识图谱与具身红黑榜。">
   <meta property="og:url" content="https://dreamfallenflowers.github.io/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -38,7 +38,7 @@
       <nav class="primary-nav" aria-label="主导航">
         <a href="#works">我们的工作</a>
         <a href="#ecosystem">社区矩阵</a>
-        <a href="#digest">每日简报</a>
+        <a href="#news">社区动态</a>
         <a href="#join">加入共建</a>
       </nav>
 
@@ -54,7 +54,7 @@
     <div class="mobile-nav" id="mobile-nav" hidden>
       <a href="#works">我们的工作</a>
       <a href="#ecosystem">社区矩阵</a>
-      <a href="#digest">每日简报</a>
+      <a href="#news">社区动态</a>
       <a href="#join">加入共建</a>
       <a href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">EAI Wiki ↗</a>
       <a href="https://dreamfallenflowers.github.io/embodied-redblack/" target="_blank" rel="noopener">具身红黑榜 ↗</a>
@@ -68,12 +68,12 @@
         <p class="eyebrow"><span class="dot"></span> EMBODIEDPEER · OPEN RESEARCH COMMUNITY</p>
         <h1>一线具身研究者的<br><em>开放同行网络。</em></h1>
         <p class="hero-lead">
-          把散落在聊天记录里的新论文、开源项目、真机踩坑和职场实话沉淀下来。
-          在这里，群友发布的每一篇<strong>「我们的工作」</strong>都不会被刷屏淹没，而是永久上墙、互联 EAI Wiki，让更多人看见你们的研究。
+          把散落在聊天记录里的原创论文、开源模型、工具平台、真机踩坑和职场实话沉淀下来。
+          在这里，群友发布的每一项<strong>「我们的工作」</strong>都不会被刷屏淹没，而是永久上墙、联动 EAI Wiki，让更多人看见你们的成果。
         </p>
         <div class="hero-cta">
           <a class="btn btn--orange" href="#works">浏览「我们的工作」 <span class="arrow">↓</span></a>
-          <a class="btn btn--ghost" href="#join">加入 QQ 研学群 1097634891</a>
+          <a class="btn btn--ghost" href="#join">扫码加入 QQ 研学群</a>
           <a class="btn btn--ghost" href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">打开 EAI Wiki ↗</a>
         </div>
         <div class="hero-stats" aria-label="社区关键指标">
@@ -90,8 +90,8 @@
             <span>32 条具身技术路线</span>
           </div>
           <div class="stat">
-            <strong>22:30</strong>
-            <span>每日论文+群聊简报</span>
+            <strong id="stat-updates">—</strong>
+            <span>社区最新动态</span>
           </div>
         </div>
       </div>
@@ -106,13 +106,13 @@
           </div>
         </div>
         <div class="mascot-terminal" aria-label="大肥鱼交互示例">
-          <div class="term-line"><span class="term-user">群友</span> <span>分享一下<strong>我们的工作</strong>：OneSteer 一步扩散人形全身控制 https://arxiv.org/abs/2610.41354</span></div>
-          <div class="term-line term-bot"><span class="term-tag">大肥鱼</span> <span>已自动解析一手论文并同步至官网「我们的工作」专栏！永久卡片直达：dreamfallenflowers.github.io/#work=onesteer</span></div>
+          <div class="term-line"><span class="term-user">群友</span> <span>欢迎关注<strong>我们的工作</strong> Phoenix-MWA，数据管线/预训练/RTC部署全栈开源 https://github.com/Anyverse-Dynamics/Phoenix-MWA</span></div>
+          <div class="term-line term-bot"><span class="term-tag">大肥鱼</span> <span>已自动解析项目并同步至官网「我们的工作」与「社区动态」！永久卡片直达：dreamfallenflowers.github.io/#work=phoenix-mwa</span></div>
           <div class="term-line"><span class="term-user">群友</span> <span>今天群里都聊了啥？顺便查下知识库里的灵巧手</span></div>
           <div class="term-line term-bot"><span class="term-tag">大肥鱼</span> <span>自然语言直达，无需死记指令：群聊精华 + EAI Wiki 词条秒回，长文自动分段发。</span></div>
         </div>
         <div class="mascot-foot">
-          <span>QQ 群号：<code>1097634891</code></span>
+          <span>QQ 群：<a href="#join" style="color:#ff8c70;font-weight:600;">扫码入群 ↓</a></span>
           <span>公众号：<code>具身同行</code></span>
         </div>
       </aside>
@@ -125,7 +125,7 @@
           <p class="eyebrow"><span class="dot dot--blue"></span> COMMUNITY SPOTLIGHT · 群友新作展厅</p>
           <h2>我们的工作</h2>
           <p class="section-desc">
-            收录「具身同行」QQ 群友分享的原创论文、开源框架、数据集与真机系统。在群里发送包含 <code>我们的工作</code> 的宣传消息，大肥鱼会自动解析并同步至本专栏。
+            收录「具身同行」QQ 群友分享的论文、开源模型、开源项目、硬件真机、工具平台、调研教程与竞赛方案。在群里发送包含 <code>我们的工作</code>（或自研开源宣传）的消息，大肥鱼会自动解析并同步至本专栏。
           </p>
         </div>
         <div class="section-actions">
@@ -201,23 +201,23 @@
             <span class="matrix-index">04</span>
             <span class="matrix-tag">QQ 群 + 大肥鱼</span>
           </div>
-          <h3>研学群 1097634891</h3>
-          <p>一线硕博与具身工程师日常吹水、排错、发论文宣传。DeepSeek-V4.1-Flash 驱动的大肥鱼全天在线，支持自然语言查 Wiki、总结群聊、生成日报与自动收录新作。</p>
-          <button class="matrix-copy" type="button" data-copy="1097634891">点击复制 QQ 群号 1097634891</button>
+          <h3>具身同行 QQ 研学群</h3>
+          <p>一线硕博与具身工程师日常吹水、排错、发论文与开源宣传。DeepSeek-V4.1-Flash 驱动的大肥鱼全天在线，支持查 Wiki、总结群聊与自动收录新作。（已关闭号搜索，需扫码入群）</p>
+          <a class="matrix-link" href="#join">扫码加入 QQ 群 ↓</a>
         </div>
       </div>
     </section>
 
-    <!-- Daily Digest Preview -->
-    <section class="section wrap" id="digest">
+    <!-- Community Updates -->
+    <section class="section wrap" id="news">
       <div class="section-head">
         <div>
-          <p class="eyebrow"><span class="dot dot--blue"></span> DAILY DIGEST · 前沿论文 + 群聊精华</p>
-          <h2>近期具身每日简报</h2>
-          <p class="section-desc">每晚 22:30 自动采集 arXiv / HuggingFace Daily / GitHub 具身开源仓库，并融合当日 QQ 群真实讨论精华。</p>
+          <p class="eyebrow"><span class="dot dot--blue"></span> COMMUNITY UPDATES · 论文发表 / 开源发布 / 获奖喜报</p>
+          <h2>社区动态</h2>
+          <p class="section-desc">记录「具身同行」群友的新作发布、开源项目上线、国际挑战赛获奖喜报与社区重要里程碑。</p>
         </div>
       </div>
-      <div class="digest-list" id="digest-list"></div>
+      <div class="timeline-list" id="updates-list"></div>
     </section>
 
     <!-- Join & Contribute -->
@@ -225,21 +225,21 @@
       <div class="join-panel">
         <div class="join-copy">
           <p class="eyebrow"><span class="dot"></span> JOIN &amp; CONTRIBUTE</p>
-          <h2>把你们的最新工作<br><em>放进「我们的工作」专栏</em></h2>
-          <p>无需填繁琐表格，也无需提 PR。加入 QQ 群后像平时发宣传一样发送消息即可自动上墙。</p>
+          <h2>把你们的最新成果<br><em>放进「我们的工作」专栏</em></h2>
+          <p>无论论文、开源模型、硬件真机、工具平台还是竞赛方案，都无需填繁琐表格或提 PR。扫码入群后像平时发宣传一样发送消息即可自动上墙。</p>
           <div class="join-steps">
             <div class="step">
               <span>01</span>
               <div>
-                <strong>加入具身同行 QQ 群</strong>
-                <p>群号 <code>1097634891</code>（或微信搜索关注公众号「具身同行」）。</p>
+                <strong>扫码加入具身同行 QQ 群</strong>
+                <p>本群已关闭直接搜群号，请使用手机 QQ 扫描右侧二维码申请入群（也可微信搜索关注公众号「具身同行」）。</p>
               </div>
             </div>
             <div class="step">
               <span>02</span>
               <div>
-                <strong>群内发送带「我们的工作」的宣传</strong>
-                <p>附上论文 arXiv / 项目主页 / GitHub 链接及简短介绍，大肥鱼自动解析并同步官网展厅，同时返回专属分享链接。</p>
+                <strong>群内分享论文、开源项目或工具</strong>
+                <p>带上「我们的工作」（或自研开源说明）并附上论文 arXiv / GitHub / 项目主页链接，大肥鱼自动解析并同步至官网展厅与社区动态。</p>
               </div>
             </div>
             <div class="step">
@@ -252,18 +252,24 @@
           </div>
         </div>
         <div class="join-actions-box">
-          <div class="join-code-card">
-            <span class="label">QQ 研学群号</span>
-            <strong class="big-code">1097634891</strong>
-            <button class="btn btn--orange" type="button" data-copy="1097634891">复制群号</button>
+          <div class="join-code-card qr-card">
+            <span class="label">QQ 研学群二维码（关闭搜号 · 请扫码）</span>
+            <div class="qr-frame">
+              <img class="qr-img" id="qq-qr-img" src="assets/img/qq-group-qr.png" alt="具身同行 QQ 研学群二维码" onerror="this.hidden=true;document.getElementById('qq-qr-fallback').hidden=false;">
+              <div class="qr-fallback" id="qq-qr-fallback" hidden>
+                <strong>QQ 群二维码待上传</strong>
+                <span>群已关闭直接搜群号，放置 <code>assets/img/qq-group-qr.png</code> 后此处自动显示扫码入群二维码。</span>
+              </div>
+            </div>
+            <p class="qr-hint">打开手机 QQ 扫一扫加入「具身同行」研学群</p>
           </div>
           <div class="join-code-card">
             <span class="label">群内自动上墙示例</span>
-            <p class="sample-msg">“分享一下<strong>我们的工作</strong> OneSteer：一步扩散人形全身控制器，真机 G1 已验证！论文 https://arxiv.org/abs/2610.41354 欢迎大家交流指正~”</p>
+            <p class="sample-msg">“欢迎关注<strong>我们的工作</strong> Phoenix-MWA：面向真机的世界-动作基础模型，数据管线/预训练/RTC部署全栈开源 https://github.com/Anyverse-Dynamics/Phoenix-MWA 欢迎大家交流指正~”</p>
           </div>
           <div class="join-code-card">
-            <span class="label">管理员撤下 / 修订指令</span>
-            <p class="sample-msg">群主或管理员可随时在群内发送 <code>撤下工作 CWxxxx</code> 或自然语言 <code>把工作 CWxxxx 撤下来</code>，官网自动同步移除。</p>
+            <span class="label">管理员同步 / 撤下指令</span>
+            <p class="sample-msg">群主或管理员可随时发送 <code>发布动态 12月x日 群友xx斩获xx奖</code> 同步社区动态，或发 <code>撤下工作 CWxxxx</code> 同步移除。</p>
           </div>
         </div>
       </div>

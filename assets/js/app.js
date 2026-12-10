@@ -14,9 +14,21 @@
 
   const DOMAIN_LABEL = Object.fromEntries(DOMAINS.map((d) => [d.id, d.label]));
 
+  const WORK_TYPE_LABEL = {
+    paper: '论文',
+    model: '开源模型',
+    open_source: '开源项目',
+    hardware: '硬件真机',
+    tool: '工具',
+    platform: '社区平台',
+    guide: '调研教程',
+    competition: '竞赛方案',
+    other: '社区成果',
+  };
+
   const state = {
     works: [],
-    digests: [],
+    updates: [],
     domain: 'all',
     query: '',
     onlyOss: false,
@@ -71,6 +83,7 @@
       if (!q) return true;
       const hay = [
         w.title, w.subtitle, w.authors, w.org, w.venue, w.tldr,
+        WORK_TYPE_LABEL[w.work_type] || w.work_type || '',
         w.promo_quote, w.submitted_by, ...(w.tags || []),
       ].join(' ').toLowerCase();
       return hay.includes(q);
@@ -96,6 +109,10 @@
       const links = (w.links || []).slice(0, 3).map((lk) => (
         `<a class="chip-link" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener" data-stop>${escapeHtml(lk.label)} ↗</a>`
       )).join('');
+      const typeLabel = WORK_TYPE_LABEL[w.work_type] || '';
+      const typeBadge = typeLabel
+        ? `<span class="badge badge--type">${escapeHtml(typeLabel)}</span>`
+        : '';
       const wikiBadge = w.wiki_entry_id
         ? `<span class="badge badge--wiki">EAI Wiki 联动</span>`
         : '';
@@ -112,6 +129,7 @@
         <article class="work-card" data-work-id="${escapeHtml(w.id)}">
           <div class="work-badges">
             <span class="badge badge--domain">${escapeHtml(DOMAIN_LABEL[w.domain] || w.domain)}</span>
+            ${typeBadge}
             <span class="badge">${escapeHtml(w.venue || String(w.year || ''))}</span>
             ${ossBadge}
             ${wikiBadge}
@@ -149,9 +167,11 @@
       ? `<a class="btn btn--ghost btn--sm" href="https://dreamfallenflowers.github.io/eai-wiki/#/entry/${encodeURIComponent(w.wiki_entry_id)}" target="_blank" rel="noopener">在 EAI Wiki 查看词条 ↗</a>`
       : '';
 
+    const typeLabel = WORK_TYPE_LABEL[w.work_type] || '';
     body.innerHTML = `
       <div class="work-badges" style="margin-bottom:12px;">
         <span class="badge badge--domain">${escapeHtml(DOMAIN_LABEL[w.domain] || w.domain)}</span>
+        ${typeLabel ? `<span class="badge badge--type">${escapeHtml(typeLabel)}</span>` : ''}
         <span class="badge">${escapeHtml(w.venue || String(w.year || ''))}</span>
         ${w.open_source ? '<span class="badge badge--oss">已开源</span>' : ''}
         <span class="badge">ID: ${escapeHtml(w.id)}</span>
@@ -184,26 +204,45 @@
     }
   }
 
-  function renderDigests() {
-    const host = $('#digest-list');
+  function renderUpdates() {
+    const host = $('#updates-list');
+    const statEl = $('#stat-updates');
+    if (statEl) statEl.textContent = `${state.updates.length}+`;
     if (!host) return;
-    if (!state.digests.length) {
-      host.innerHTML = '<div class="empty-state">每日简报即将同步上线。</div>';
+    if (!state.updates.length) {
+      host.innerHTML = '<div class="empty-state">社区动态即将同步上线。</div>';
       return;
     }
-    host.innerHTML = state.digests.slice(0, 3).map((d) => `
-      <article class="digest-card">
-        <div class="digest-head">
-          <span class="digest-day">${escapeHtml(d.day)} 每日简报</span>
-          <span class="digest-counts">论文 ${escapeHtml(d.paper_count)} 篇 · 开源 ${escapeHtml(d.repo_count)} 个 · 群聊 ${escapeHtml(d.chat_count)} 条</span>
-        </div>
-        <h3>${escapeHtml(d.headline)}</h3>
-        <p>${escapeHtml(d.summary)}</p>
-        <ul class="digest-bullets">
-          ${(d.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
-        </ul>
-      </article>
-    `).join('');
+    const catClassMap = {
+      award: 'badge--award',
+      work: 'badge--work',
+      milestone: 'badge--milestone',
+      release: 'badge--release',
+    };
+    host.innerHTML = state.updates.slice(0, 12).map((u) => {
+      const catCls = catClassMap[u.category] || '';
+      const cardCls = u.category === 'award' ? 'timeline-card timeline-card--award' : 'timeline-card';
+      const linkHtml = u.link
+        ? `<a class="timeline-link" href="${escapeHtml(u.link)}" target="_blank" rel="noopener">查看详情 ↗</a>`
+        : '';
+      return `
+        <article class="${cardCls}">
+          <div class="timeline-date">
+            <strong>${escapeHtml(u.date_label || u.date)}</strong>
+            <span>${escapeHtml((u.date || '').slice(0, 4))}</span>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-meta">
+              <span class="badge ${catCls}">${escapeHtml(u.category_label || u.category)}</span>
+              ${u.member ? `<span class="timeline-member">群友：${escapeHtml(u.member)}</span>` : ''}
+            </div>
+            <h3>${escapeHtml(u.title)}</h3>
+            <p>${escapeHtml(u.summary)}</p>
+            ${linkHtml}
+          </div>
+        </article>
+      `;
+    }).join('');
   }
 
   function checkDeepLink() {
@@ -217,17 +256,17 @@
 
   async function init() {
     try {
-      const [wRes, dRes] = await Promise.all([
+      const [wRes, uRes] = await Promise.all([
         fetch('data/works.json', { cache: 'no-cache' }),
-        fetch('data/digests.json', { cache: 'no-cache' }),
+        fetch('data/updates.json', { cache: 'no-cache' }),
       ]);
       if (wRes.ok) {
         const wData = await wRes.json();
         state.works = Array.isArray(wData.works) ? wData.works : [];
       }
-      if (dRes.ok) {
-        const dData = await dRes.json();
-        state.digests = Array.isArray(dData.digests) ? dData.digests : [];
+      if (uRes.ok) {
+        const uData = await uRes.json();
+        state.updates = Array.isArray(uData.updates) ? uData.updates : [];
       }
     } catch (err) {
       console.error('Failed to load community data:', err);
@@ -235,7 +274,7 @@
 
     renderDomainPills();
     renderWorks();
-    renderDigests();
+    renderUpdates();
     checkDeepLink();
 
     $('#domain-filters')?.addEventListener('click', (e) => {

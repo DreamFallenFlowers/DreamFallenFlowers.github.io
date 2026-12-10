@@ -1,0 +1,72 @@
+{
+  "updated_at": "2026-12-11",
+  "note": "记录「具身同行」社群成员的论文发表、开源发布、竞赛夺冠与社区重要里程碑。",
+  "updates": [
+    {
+      "id": "update-2026-12-11-portal",
+      "date": "2026-12-11",
+      "date_label": "12月11日",
+      "category": "milestone",
+      "category_label": "社区里程碑",
+      "member": "梦落花 & 大肥鱼",
+      "title": "「具身同行 · EmbodiedPeer」社群总门户上线，「我们的工作」专栏正式开放",
+      "summary": "总门户站点上线并串联 EAI Wiki、具身红黑榜与公众号；QQ 群助手大肥鱼升级至 v0.7.5，自动捕捉群友发布的论文、开源项目、硬件工具与竞赛方案并同步上墙。",
+      "link": "https://dreamfallenflowers.github.io/#works"
+    },
+    {
+      "id": "update-2026-11-opus-neurips",
+      "date": "2026-11-28",
+      "date_label": "11月下旬",
+      "category": "award",
+      "category_label": "🏆 获奖喜报",
+      "member": "opus",
+      "title": "群友 opus 斩获 NeurIPS 2026 Sim2Real 官方挑战赛仿真 & 真机双料冠军！",
+      "summary": "在 NeurIPS 2026 官方 Sim2Real 机器人操作挑战赛（涵盖倒水、开抽屉等操作任务，仿真晋级后上统一真机决赛）中，群友 opus 拿下仿真与真机双赛道第一名，全群沸腾催更夺冠经验分享。",
+      "link": ""
+    },
+    {
+      "id": "update-2026-11-17-redblack",
+      "date": "2026-11-17",
+      "date_label": "11月17日",
+      "category": "release",
+      "category_label": "社区发布",
+      "member": "梦落花",
+      "title": "「具身红黑榜」在群内正式发布，开放具身企业匿名评价共建",
+      "summary": "围绕薪资待遇、工作氛围与个人成长三项 5 分制评价，群友开始持续贡献一线实习与社招真实反馈。",
+      "link": "https://dreamfallenflowers.github.io/embodied-redblack/"
+    },
+    {
+      "id": "update-2026-10-28-adapolicy",
+      "date": "2026-10-28",
+      "date_label": "10月28日",
+      "category": "work",
+      "category_label": "开源发布",
+      "member": "h0rizon",
+      "title": "群友 h0rizon 开源自研 VLA 精细操作策略模型 AdaPolicy",
+      "summary": "在群内放出 VLA 精细操作双插任务实机演示视频并开源完整模型仓库 teee000/AdaPolicy（Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction）。",
+      "link": "https://github.com/teee000/AdaPolicy"
+    },
+    {
+      "id": "update-2026-10-24-phoenix",
+      "date": "2026-10-24",
+      "date_label": "10月24日",
+      "category": "work",
+      "category_label": "新工作发布",
+      "member": ".紅日.",
+      "title": "群友 .紅日.（国科大赵冬斌老师课题组）分享并全栈开源 Phoenix-MWA",
+      "summary": "面向真机的 World-Action 基础模型，陆续开源数据管线、Encoder 训练、预训练、后训练与 RTC 部署代码（115+ Stars），主打「预训练平权」。",
+      "link": "https://github.com/Anyverse-Dynamics/Phoenix-MWA"
+    },
+    {
+      "id": "update-2026-10-12-agents",
+      "date": "2026-10-12",
+      "date_label": "10月12日",
+      "category": "work",
+      "category_label": "开源调研",
+      "member": "hurica",
+      "title": "群友 hurica 发布《具身 Agent 论文调研集合》及在线文献库",
+      "summary": "系统整理规划、记忆与自我改进三大方向的具身 Agent 核心工作，同步上线交互式文献检索页面并发表于「具身同行」公众号。",
+      "link": "https://github.com/hongboduan/awesome-embodied-agents"
+    }
+  ]
+}

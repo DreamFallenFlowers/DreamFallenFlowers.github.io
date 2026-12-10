@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-12-10",
+  "note": "本文件由「具身同行」QQ 群机器人「大肥鱼」自动捕捉包含『我们的工作』的群友宣传并同步更新；管理员可在群内一句『撤下工作 编号』随时管理。",
+  "works": [
+    {
+      "id": "onesteer",
+      "work_code": "CW2026120701",
+      "title": "OneSteer",
+      "subtitle": "一步扩散人形全身控制器：兼顾通用运动跟踪与测试时可操控性",
+      "authors": "社区收录示例（arXiv 2610.41354）",
+      "org": "EmbodiedPeer 专栏展示样例",
+      "domain": "humanoid",
+      "year": 2026,
+      "venue": "arXiv 2026",
+      "open_source": true,
+      "is_seed_example": true,
+      "tldr": "将一步扩散全身运动跟踪与测试时可微任务代价引导结合，在冻结权重下通过输入噪声优化与身体组参考掩码实现低矮通过、越障等全身操控，已在仿真和 Unitree G1 真机验证。",
+      "highlights": [
+        "一步扩散策略兼顾高频实时控制与多模态动作表达能力",
+        "无需重训即可在测试时利用可微代价引导全身轨迹",
+        "仿真与 Unitree G1 真机均完成低矮钻行、越障等任务验证"
+      ],
+      "promo_quote": "（展示样例）群友发『我们的工作 + 论文/项目链接』后，大肥鱼会自动生成同类作品卡片并同步上墙，同时生成专属分享链接！",
+      "submitted_by": "梦落花",
+      "submitted_at": "2026-12-07",
+      "tags": ["人形机器人", "全身控制", "扩散策略", "Unitree G1"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2610.41354" }
+      ]
+    },
+    {
+      "id": "worldvla",
+      "work_code": "CW2026120702",
+      "title": "WorldVLA",
+      "subtitle": "统一自回归世界-动作模型：联合预测未来视觉与机器人动作",
+      "authors": "社区收录示例（EAI Wiki 联动样例）",
+      "org": "EmbodiedPeer 专栏展示样例",
+      "domain": "world-model",
+      "year": 2025,
+      "venue": "arXiv 2025",
+      "open_source": true,
+      "is_seed_example": true,
+      "tldr": "在同一自回归骨干内联合预测未来图像与机器人动作，让世界模型帮助动作理解物理规律、动作反向增强视觉理解，并用注意力掩码缓解动作序列的自回归误差累积。",
+      "highlights": [
+        "统一图像与动作 token 空间，探索世界模型与 VLA 策略协同训练",
+        "采用结构化注意力掩码降低长序列动作自回归误差累积",
+        "已与 EAI Wiki 词条深度联动，支持一键跳转阅读局限与对比分析"
+      ],
+      "promo_quote": "（展示样例）已收录进 EAI Wiki 的群友工作会自动亮起「EAI Wiki 联动」蓝色徽章，形成双站导流。",
+      "submitted_by": "大肥鱼",
+      "submitted_at": "2026-12-07",
+      "tags": ["VLA", "世界模型", "自回归", "操作"],
+      "wiki_entry_id": "worldvla",
+      "links": [
+        { "label": "EAI Wiki", "url": "https://dreamfallenflowers.github.io/eai-wiki/#/entry/worldvla" }
+      ]
+    }
+  ]
+}

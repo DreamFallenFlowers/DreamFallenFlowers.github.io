@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>具身同行 · EmbodiedPeer — 一线具身智能研究者的开放同行网络</title>
+  <meta name="description" content="具身同行（EmbodiedPeer）是由一线具身智能研究者共建的开放社区：群友「我们的工作」新作展厅、EAI Wiki 知识库、具身红黑榜、每日具身简报与 AI 助手大肥鱼。">
+  <meta name="theme-color" content="#141413">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="具身同行 · EmbodiedPeer">
+  <meta property="og:title" content="具身同行 · EmbodiedPeer — 具身智能开放研究社区">
+  <meta property="og:description" content="收录群友一线「我们的工作」、EAI Wiki 知识图谱、具身红黑榜与每日具身前沿简报。">
+  <meta property="og:url" content="https://dreamfallenflowers.github.io/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="具身同行 EmbodiedPeer 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="1" y="1" width="34" height="34" rx="8" fill="#181816" stroke="#2d2c28"/>
+            <path d="M9 24V12h9.5v2.8h-6.2v1.8h5.3v2.7h-5.3v1.9h6.4V24H9Z" fill="#f2efe6"/>
+            <circle cx="25.5" cy="12" r="2.6" fill="#ff4b1f"/>
+            <circle cx="25.5" cy="22" r="2.2" fill="#4d6bfe"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">具身同行</span>
+          <span class="brand-sub">EMBODIEDPEER</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="#works">我们的工作</a>
+        <a href="#ecosystem">社区矩阵</a>
+        <a href="#digest">每日简报</a>
+        <a href="#join">加入共建</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--ghost btn--sm" href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">EAI Wiki ↗</a>
+        <a class="btn btn--orange btn--sm" href="#join">提交我的工作</a>
+        <button class="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#works">我们的工作</a>
+      <a href="#ecosystem">社区矩阵</a>
+      <a href="#digest">每日简报</a>
+      <a href="#join">加入共建</a>
+      <a href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">EAI Wiki ↗</a>
+      <a href="https://dreamfallenflowers.github.io/embodied-redblack/" target="_blank" rel="noopener">具身红黑榜 ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> EMBODIEDPEER · OPEN RESEARCH COMMUNITY</p>
+        <h1>一线具身研究者的<br><em>开放同行网络。</em></h1>
+        <p class="hero-lead">
+          把散落在聊天记录里的新论文、开源项目、真机踩坑和职场实话沉淀下来。
+          在这里，群友发布的每一篇<strong>「我们的工作」</strong>都不会被刷屏淹没，而是永久上墙、互联 EAI Wiki，让更多人看见你们的研究。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn--orange" href="#works">浏览「我们的工作」 <span class="arrow">↓</span></a>
+          <a class="btn btn--ghost" href="#join">加入 QQ 研学群 1097634891</a>
+          <a class="btn btn--ghost" href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">打开 EAI Wiki ↗</a>
+        </div>
+        <div class="hero-stats" aria-label="社区关键指标">
+          <div class="stat">
+            <strong id="stat-works">—</strong>
+            <span>群友「我们的工作」</span>
+          </div>
+          <div class="stat">
+            <strong>56+</strong>
+            <span>EAI Wiki 深度词条</span>
+          </div>
+          <div class="stat">
+            <strong>7 大领域</strong>
+            <span>32 条具身技术路线</span>
+          </div>
+          <div class="stat">
+            <strong>22:30</strong>
+            <span>每日论文+群聊简报</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="mascot-card" aria-label="社区 AI 助手大肥鱼">
+        <div class="mascot-head">
+          <img class="mascot-avatar" src="assets/img/dafeiyu-avatar.png" alt="大肥鱼 · 具身同行社区 AI 助手">
+          <div>
+            <div class="mascot-badge"><span class="pulse"></span> ONLINE · DEEPSEEK-V4.1-FLASH</div>
+            <h2>大肥鱼 · 社区 AI 助手</h2>
+            <p>全群共享上下文 · 自动捕捉「我们的工作」上墙</p>
+          </div>
+        </div>
+        <div class="mascot-terminal" aria-label="大肥鱼交互示例">
+          <div class="term-line"><span class="term-user">群友</span> <span>分享一下<strong>我们的工作</strong>：OneSteer 一步扩散人形全身控制 https://arxiv.org/abs/2610.41354</span></div>
+          <div class="term-line term-bot"><span class="term-tag">大肥鱼</span> <span>已自动解析一手论文并同步至官网「我们的工作」专栏！永久卡片直达：dreamfallenflowers.github.io/#work=onesteer</span></div>
+          <div class="term-line"><span class="term-user">群友</span> <span>今天群里都聊了啥？顺便查下知识库里的灵巧手</span></div>
+          <div class="term-line term-bot"><span class="term-tag">大肥鱼</span> <span>自然语言直达，无需死记指令：群聊精华 + EAI Wiki 词条秒回，长文自动分段发。</span></div>
+        </div>
+        <div class="mascot-foot">
+          <span>QQ 群号：<code>1097634891</code></span>
+          <span>公众号：<code>具身同行</code></span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Featured Column: 我们的工作 -->
+    <section class="section wrap" id="works">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="dot dot--blue"></span> COMMUNITY SPOTLIGHT · 群友新作展厅</p>
+          <h2>我们的工作</h2>
+          <p class="section-desc">
+            收录「具身同行」QQ 群友分享的原创论文、开源框架、数据集与真机系统。在群里发送包含 <code>我们的工作</code> 的宣传消息，大肥鱼会自动解析并同步至本专栏。
+          </p>
+        </div>
+        <div class="section-actions">
+          <button class="btn btn--ghost btn--sm" type="button" id="btn-how-to-post">如何自动上墙？</button>
+        </div>
+      </div>
+
+      <div class="works-toolbar">
+        <div class="filter-pills" id="domain-filters" role="tablist" aria-label="按研究方向筛选"></div>
+        <div class="toolbar-right">
+          <label class="search-box" aria-label="搜索我们的工作">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.4" stroke="currentColor" stroke-width="1.6"/><path d="m12.8 12.8 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input type="search" id="works-search" placeholder="搜索标题、作者、机构、关键词…">
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="filter-oss">
+            <span>仅看已开源</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="works-meta-bar">
+        <span id="works-count">正在加载群友工作…</span>
+        <span class="meta-hint">点击任意卡片查看完整亮点 · 支持复制专属链接转发朋友圈/知乎</span>
+      </div>
+
+      <div class="works-grid" id="works-grid"></div>
+    </section>
+
+    <!-- Ecosystem Matrix -->
+    <section class="section wrap" id="ecosystem">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> ECOSYSTEM · 社区四轮驱动</p>
+          <h2>具身同行 · 社区矩阵</h2>
+          <p class="section-desc">从知识图谱、一线科研交流、职场避坑到长文沉淀，四个节点互相导流。</p>
+        </div>
+      </div>
+
+      <div class="matrix-grid">
+        <a class="matrix-card" href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">
+          <div class="matrix-top">
+            <span class="matrix-index">01</span>
+            <span class="matrix-tag">开放知识库</span>
+          </div>
+          <h3>EAI Wiki</h3>
+          <p>覆盖导航、操作、移动操作、硬件、控制、仿真器、数据与评测七大领域、32 条技术路线与 56+ 篇结构化词条，支持群内一键检索与收录。</p>
+          <span class="matrix-link">进入知识图谱 ↗</span>
+        </a>
+
+        <a class="matrix-card" href="https://dreamfallenflowers.github.io/embodied-redblack/" target="_blank" rel="noopener">
+          <div class="matrix-top">
+            <span class="matrix-index">02</span>
+            <span class="matrix-tag">匿名职场评价</span>
+          </div>
+          <h3>具身红黑榜</h3>
+          <p>匿名收录具身智能与机器人公司的薪资待遇、工作氛围与个人成长三项 5 分制真实评价。好评与差评都摆理由，少踩春招秋招坑。</p>
+          <span class="matrix-link">查看企业榜单 ↗</span>
+        </a>
+
+        <div class="matrix-card matrix-card--static">
+          <div class="matrix-top">
+            <span class="matrix-index">03</span>
+            <span class="matrix-tag">微信公众号</span>
+          </div>
+          <h3>公众号「具身同行」</h3>
+          <p>沉淀社区原创深度论文拆解、工程实战复盘与周期研究群刊。群友投稿经审核排版后通过官方草稿箱 API 自动同步，支持共同打磨。</p>
+          <span class="matrix-link">微信搜索关注：具身同行</span>
+        </div>
+
+        <div class="matrix-card matrix-card--static">
+          <div class="matrix-top">
+            <span class="matrix-index">04</span>
+            <span class="matrix-tag">QQ 群 + 大肥鱼</span>
+          </div>
+          <h3>研学群 1097634891</h3>
+          <p>一线硕博与具身工程师日常吹水、排错、发论文宣传。DeepSeek-V4.1-Flash 驱动的大肥鱼全天在线，支持自然语言查 Wiki、总结群聊、生成日报与自动收录新作。</p>
+          <button class="matrix-copy" type="button" data-copy="1097634891">点击复制 QQ 群号 1097634891</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Digest Preview -->
+    <section class="section wrap" id="digest">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="dot dot--blue"></span> DAILY DIGEST · 前沿论文 + 群聊精华</p>
+          <h2>近期具身每日简报</h2>
+          <p class="section-desc">每晚 22:30 自动采集 arXiv / HuggingFace Daily / GitHub 具身开源仓库，并融合当日 QQ 群真实讨论精华。</p>
+        </div>
+      </div>
+      <div class="digest-list" id="digest-list"></div>
+    </section>
+
+    <!-- Join & Contribute -->
+    <section class="section wrap" id="join">
+      <div class="join-panel">
+        <div class="join-copy">
+          <p class="eyebrow"><span class="dot"></span> JOIN &amp; CONTRIBUTE</p>
+          <h2>把你们的最新工作<br><em>放进「我们的工作」专栏</em></h2>
+          <p>无需填繁琐表格，也无需提 PR。加入 QQ 群后像平时发宣传一样发送消息即可自动上墙。</p>
+          <div class="join-steps">
+            <div class="step">
+              <span>01</span>
+              <div>
+                <strong>加入具身同行 QQ 群</strong>
+                <p>群号 <code>1097634891</code>（或微信搜索关注公众号「具身同行」）。</p>
+              </div>
+            </div>
+            <div class="step">
+              <span>02</span>
+              <div>
+                <strong>群内发送带「我们的工作」的宣传</strong>
+                <p>附上论文 arXiv / 项目主页 / GitHub 链接及简短介绍，大肥鱼自动解析并同步官网展厅，同时返回专属分享链接。</p>
+              </div>
+            </div>
+            <div class="step">
+              <span>03</span>
+              <div>
+                <strong>联动 EAI Wiki 与公众号</strong>
+                <p>顺手喊一声大肥鱼“收录进 wiki”或“投稿”，一次宣传完成 群聊 + 官网展厅 + 知识库 + 公众号 四端触达。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="join-actions-box">
+          <div class="join-code-card">
+            <span class="label">QQ 研学群号</span>
+            <strong class="big-code">1097634891</strong>
+            <button class="btn btn--orange" type="button" data-copy="1097634891">复制群号</button>
+          </div>
+          <div class="join-code-card">
+            <span class="label">群内自动上墙示例</span>
+            <p class="sample-msg">“分享一下<strong>我们的工作</strong> OneSteer：一步扩散人形全身控制器，真机 G1 已验证！论文 https://arxiv.org/abs/2610.41354 欢迎大家交流指正~”</p>
+          </div>
+          <div class="join-code-card">
+            <span class="label">管理员撤下 / 修订指令</span>
+            <p class="sample-msg">群主或管理员可随时在群内发送 <code>撤下工作 CWxxxx</code> 或自然语言 <code>把工作 CWxxxx 撤下来</code>，官网自动同步移除。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>具身同行 · EmbodiedPeer</strong>
+        <p>一线具身智能研究者的开放同行网络。知识共享，真机求实。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#works">我们的工作</a>
+        <a href="https://dreamfallenflowers.github.io/eai-wiki/" target="_blank" rel="noopener">EAI Wiki ↗</a>
+        <a href="https://dreamfallenflowers.github.io/embodied-redblack/" target="_blank" rel="noopener">具身红黑榜 ↗</a>
+        <a href="https://github.com/DreamFallenFlowers" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 EmbodiedPeer · 具身同行社区</span>
+      <span>内容由社区成员共建 · 群友作品版权归原作者团队所有</span>
+    </div>
+  </footer>
+
+  <!-- Work Detail Modal -->
+  <div class="modal-backdrop" id="work-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" id="modal-close" aria-label="关闭弹窗">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

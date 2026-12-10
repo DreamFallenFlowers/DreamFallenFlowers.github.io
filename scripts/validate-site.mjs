@@ -9,7 +9,7 @@ const VALID_DOMAINS = new Set([
 const VALID_WORK_TYPES = new Set([
   'paper', 'model', 'open_source', 'hardware', 'tool', 'platform', 'guide', 'competition', 'other',
 ]);
-const VALID_UPDATE_CATS = new Set(['award', 'work', 'release', 'milestone']);
+const VALID_UPDATE_CATS = new Set(['award', 'work', 'release', 'milestone', 'discussion', 'hiring', 'resource']);
 
 let errors = 0;
 function fail(msg) {

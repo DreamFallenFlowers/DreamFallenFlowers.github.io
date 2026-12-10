@@ -218,8 +218,11 @@
       work: 'badge--work',
       milestone: 'badge--milestone',
       release: 'badge--release',
+      discussion: 'badge--discussion',
+      hiring: 'badge--hiring',
+      resource: 'badge--resource',
     };
-    host.innerHTML = state.updates.slice(0, 12).map((u) => {
+    host.innerHTML = state.updates.slice(0, 20).map((u) => {
       const catCls = catClassMap[u.category] || '';
       const cardCls = u.category === 'award' ? 'timeline-card timeline-card--award' : 'timeline-card';
       const linkHtml = u.link
@@ -234,7 +237,6 @@
           <div class="timeline-body">
             <div class="timeline-meta">
               <span class="badge ${catCls}">${escapeHtml(u.category_label || u.category)}</span>
-              ${u.member ? `<span class="timeline-member">群友：${escapeHtml(u.member)}</span>` : ''}
             </div>
             <h3>${escapeHtml(u.title)}</h3>
             <p>${escapeHtml(u.summary)}</p>

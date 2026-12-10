@@ -1,88 +1,230 @@
 {
   "updated_at": "2026-12-11",
-  "note": "收录「具身同行」QQ 群友分享的论文、开源模型、工具平台、硬件真机、教程资料与竞赛方案；大肥鱼自动捕捉含「我们的工作」的宣传并同步上墙。",
+  "note": "收录「具身同行」QQ 群友分享的论文、开源模型、开源项目、工具平台、硬件真机、调研教程与竞赛方案；大肥鱼自动捕捉含「我们的工作」及自研开源宣传并同步上墙。",
   "works": [
     {
-      "id": "phoenix-mwa",
-      "work_code": "CW2026102401",
-      "work_type": "model",
-      "title": "Phoenix-MWA",
-      "subtitle": "面向真机的世界-动作基础模型与预训练/后训练/RTC 部署全栈开源",
-      "authors": ".紅日. · 国科大赵冬斌老师课题组 / Anyverse-Dynamics",
-      "org": "国科大 · Anyverse-Dynamics",
-      "domain": "world-model",
-      "year": 2026,
-      "venue": "Open Source · 115+ ★",
-      "open_source": true,
-      "tldr": "面向真机部署的 World-Action 基础模型（MWA），陆续开源数据管线、Encoder 训练、预训练、后训练与 RTC 实时部署全栈代码，主打「预训练平权」。",
-      "highlights": [
-        "完整覆盖数据管线、Encoder 训练（encoder / prometheus 分支）、预训练、后训练与 RTC 真机部署",
-        "GitHub 已获 115+ Stars，并附带完整项目展示页与真机演示视频",
-        "社区公众号「具身同行」已发布专题深度解读文章"
-      ],
-      "promo_quote": "欢迎关注我们的工作呀！数据管线 / 预训练 / 后训练 / RTC 部署的代码都会开源，我们要预训练平权。",
-      "submitted_by": ".紅日.",
-      "submitted_at": "2026-10-24",
-      "tags": ["世界模型", "WAM", "真机部署", "全栈开源"],
-      "wiki_entry_id": "",
-      "links": [
-        { "label": "GitHub", "url": "https://github.com/Anyverse-Dynamics/Phoenix-MWA" },
-        { "label": "Project", "url": "https://openphoenix-team.github.io/Phoenix-pages/" }
-      ]
-    },
-    {
-      "id": "adapolicy",
-      "work_code": "CW2026102801",
-      "work_type": "open_source",
-      "title": "AdaPolicy",
-      "subtitle": "基于下一动作块预测的动作驱动前瞻机器人策略（VLA 精细操作）",
-      "authors": "h0rizon (teee000)",
-      "org": "社区成员原创开源",
+      "id": "loopengine",
+      "work_code": "CW2026120601",
+      "work_type": "paper",
+      "title": "LoopEngine",
+      "subtitle": "基于部署期 Rollout 的通用机器人策略循环自提升框架",
+      "authors": "BofangJia 等（社区成员团队）",
+      "org": "社区成员科研工作",
       "domain": "vla",
       "year": 2026,
-      "venue": "Open Source · 24 ★",
+      "venue": "arXiv 2026 · Open Source",
       "open_source": true,
-      "tldr": "Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction：群友自研并开源的 VLA 精细操作策略模型，在双插类精细真机操作任务上完成实机验证。",
+      "tldr": "仅用每条 rollout 的二元成功标签，无需 value model 或专家介入，让 π0.5 与 Long-WAM 等通用策略在部署中通过成功自模仿与失败相对反馈持续自我提升。",
       "highlights": [
-        "以动作驱动的前瞻机制结合 Next-Chunk Prediction 提升精细操作稳定性",
-        "群内放出真机精细操作实拍演示并直接开源完整模型代码",
-        "支持社区复现与二次魔改，欢迎 Star 与 Issue 交流"
+        "LIBERO 全部 40 个任务单策略从 95.6% 提升至 99.7%，仅需约 150 A100 GPU 小时",
+        "Franka 真机平均成功率 48.2% → 72.0%，PiPER 真机单任务 70.0% → 95.0%",
+        "分布外物体摆放鲁棒性大幅提升（π0.5 33.8% → 80.0%），代码与模型集合已全面开源"
       ],
-      "promo_quote": "之前录的 VLA 精细操作的，自己搭的模型，刚开源😂 uu 们求一下 star！",
-      "submitted_by": "h0rizon",
-      "submitted_at": "2026-10-28",
-      "tags": ["VLA", "精细操作", "Next-Chunk", "开源模型"],
+      "promo_quote": "只用每条 rollout 的 binary success label，不需要 value model 也不需要专家介入，代码已开源欢迎试用交流～",
+      "submitted_by": "想去看日出",
+      "submitted_at": "2026-12-06",
+      "tags": ["VLA", "自提升", "真机部署", "开源"],
       "wiki_entry_id": "",
       "links": [
-        { "label": "GitHub", "url": "https://github.com/teee000/AdaPolicy" }
+        { "label": "Paper", "url": "https://arxiv.org/abs/2612.06147" },
+        { "label": "GitHub", "url": "https://github.com/BofangJia/LoopEngine" },
+        { "label": "Project", "url": "https://bofangjia.github.io/LoopEngine/" }
       ]
     },
     {
-      "id": "awesome-embodied-agents",
-      "work_code": "CW2026101201",
-      "work_type": "guide",
-      "title": "Awesome Embodied Agents",
-      "subtitle": "具身 Agent 论文调研集合与交互式文献库：规划、记忆与自我改进",
-      "authors": "hurica (hongboduan)",
-      "org": "社区成员原创整理",
-      "domain": "data-eval",
+      "id": "sip-wam",
+      "work_code": "CW2026120602",
+      "work_type": "paper",
+      "title": "SIP · Self-Imagination Post-Training",
+      "subtitle": "面向 IDM 世界-动作模型的自我想象对齐后训练方法",
+      "authors": "BofangJia 等（社区成员团队）",
+      "org": "社区成员科研工作",
+      "domain": "world-model",
       "year": 2026,
-      "venue": "Survey & Library",
+      "venue": "arXiv 2026 · Open Source",
       "open_source": true,
-      "tldr": "围绕具身智能体的规划（Planning）、记忆（Memory）与自我改进（Self-Improvement）三大主线系统梳理前沿论文，配套可在线检索的交互式文献库站点。",
+      "tldr": "针对 IDM-based World Action Model 想象轨迹可执行性不足的问题，用成功 rollout 中模型自身的 imagined future 反过来以原生 flow-matching 目标监督世界模型，冻结 action expert 即可显著提效。",
       "highlights": [
-        "按规划、记忆、自我改进结构化分类，方便快速建立具身 Agent 研究脉络",
-        "提供在线交互式文献库页面与 GitHub 仓库持续更新",
-        "已作为精选调研发表于「具身同行」微信公众号"
+        "在 LIBERO 与 RoboTwin 2.0 上全面提升全部 7 个 IDM-based WAM 模型",
+        "PiPER 真机仅跑 1 轮（每任务 20 条 rollout），Long-WAM 从 63.75% 提升到 85.00%",
+        "动态彩光、物体扰动与 OOD 摆放三类未见扰动下真机成功率均提升 18–37 个百分点"
       ],
-      "promo_quote": "聚焦规划、记忆与自我改进的具身 Agent 论文调研集合，配套在线文献库方便查阅。",
-      "submitted_by": "hurica",
-      "submitted_at": "2026-10-12",
-      "tags": ["具身Agent", "文献库", "规划与记忆", "开源调研"],
+      "promo_quote": "代码已开源，欢迎做 IDM-based WAM 的朋友接入自己的模型试试，也欢迎批评指正！",
+      "submitted_by": "想去看日出",
+      "submitted_at": "2026-12-06",
+      "tags": ["世界模型", "WAM", "后训练", "真机鲁棒性"],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Library", "url": "https://hongboduan.github.io/awesome-embodied-agents/#library" },
-        { "label": "GitHub", "url": "https://github.com/hongboduan/awesome-embodied-agents" }
+        { "label": "Paper", "url": "https://arxiv.org/abs/2612.06153" },
+        { "label": "GitHub", "url": "https://github.com/BofangJia/SIP" },
+        { "label": "Project", "url": "https://bofangjia.github.io/SIP/" }
+      ]
+    },
+    {
+      "id": "neurips-robosyn-champion",
+      "work_code": "CW2026120301",
+      "work_type": "competition",
+      "title": "NeurIPS 2026 RoboSynChallenge 双料冠军方案",
+      "subtitle": "fmc3-no1 队斩获官方 Sim2Real 挑战赛仿真 & 真机双赛道第一名",
+      "authors": "opus · fmc3-no1 队",
+      "org": "社区成员竞赛团队",
+      "domain": "sim2real",
+      "year": 2026,
+      "venue": "NeurIPS 2026 · Double Champion",
+      "open_source": false,
+      "tldr": "在 NeurIPS 2026 官方 RoboSynChallenge 机器人操作挑战赛（覆盖倒水、开抽屉等操作任务，仿真初赛晋级后进入统一真机决赛）中，一举拿下仿真与真机双料冠军并公开发布实战复盘。",
+      "highlights": [
+        "同时夺得 NeurIPS 2026 RoboSynChallenge 仿真赛道与统一真机决赛双料冠军",
+        "针对仿真与真机动力学差异采用差异化策略架构与迁移方案",
+        "已公开夺冠思路与真机演示复盘，欢迎社区同学交流讨论"
+      ],
+      "promo_quote": "我们（fmc3-no1 队）在 NeurIPS 2026 RoboSynChallenge 拿下仿真 & 真机双料冠军，欢迎大家评论交流！",
+      "submitted_by": "opus",
+      "submitted_at": "2026-12-03",
+      "tags": ["NeurIPS", "Sim2Real", "竞赛冠军", "真机操作"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "复盘分享", "url": "https://www.xiaohongshu.com/discovery/item/6b10bf09000000002a00fd88" }
+      ]
+    },
+    {
+      "id": "cameralogbench",
+      "work_code": "CW2026112901",
+      "work_type": "paper",
+      "title": "CameraLogBench (MediaStormBench)",
+      "subtitle": "联合影视飓风推出的真实实拍 Log 色彩与影视工作流多模态评测基准",
+      "authors": "南天 × 影视飓风技术团队",
+      "org": "MediaStorm-Tech × 社区合作",
+      "domain": "data-eval",
+      "year": 2026,
+      "venue": "arXiv 2026 · Benchmark",
+      "open_source": true,
+      "tldr": "基于影视飓风真实拍摄的 330 段涵盖 20 款摄影设备的实拍 Log 素材，系统评测 13 个主流多模态大模型对真实画面细微明暗与色彩层次的感知能力，论文、代码、数据集与排行榜全公开。",
+      "highlights": [
+        "覆盖 ARRI、Sony、RED、Canon、DJI、Apple 等 20 款真实设备 330 段无元数据实拍素材",
+        "揭示前沿大模型在去除色卡与设备先验后真实色彩感知率不足三成的核心短板",
+        "配套在线实时排行榜、GitHub 评测代码与 HuggingFace 数据集"
+      ],
+      "promo_quote": "我们推出的影视工作流公开评测 MediaStormBench 第一部分 CameraLogBench，论文、数据集、开源代码和实时排行榜已全部公开！",
+      "submitted_by": "南天",
+      "submitted_at": "2026-11-29",
+      "tags": ["多模态评测", "Benchmark", "视觉感知", "开源数据集"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Leaderboard", "url": "https://tech.ysjf.com/mediastormbench/" },
+        { "label": "Paper", "url": "https://arxiv.org/abs/2611.32172" },
+        { "label": "GitHub", "url": "https://github.com/MediaStorm-Tech/MediaStormBench/tree/main/CameraLogBench" }
+      ]
+    },
+    {
+      "id": "yuheng",
+      "work_code": "CW2026112701",
+      "work_type": "model",
+      "title": "Yuheng · 通用机器人任务进度模型",
+      "subtitle": "语义对齐、可定义参考轨迹标尺的跨本体泛化进度模型与 Yuheng Bench",
+      "authors": "Sway. (子昊) · 炎曦动力 Primotion 团队",
+      "org": "炎曦动力 · Primotion AI",
+      "domain": "data-eval",
+      "year": 2026,
+      "venue": "Open Model · 讨论会专场",
+      "open_source": true,
+      "tldr": "打破传统进度模型依赖时间标签与成功轨迹偏置的局限，通过语义对齐标注与用户可定义参考轨迹实现跨视角、跨本体泛化；配套人工质检的 Yuheng Bench 评测集，模型已开源并提供交互式 Demo。",
+      "highlights": [
+        "仅用 16k 条打标数据训练，任务进度判断持平 GPT6，理解能力超越所有开源模型",
+        "擅长识别分布外视频中的任务停滞、进度回退与失败恢复等复杂执行状态",
+        "作者于本群重启线上讨论会专场完整拆解设计思路与实测细节"
+      ],
+      "promo_quote": "目前模型已经开源，欢迎大家体验项目主页中的交互式 Demo，也非常期待和社区交流讨论！",
+      "submitted_by": "Sway.",
+      "submitted_at": "2026-11-27",
+      "tags": ["进度模型", "Reward/Progress", "跨本体泛化", "讨论会分享"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Project & Demo", "url": "https://primotion-ai.github.io/yuheng.github.io/" }
+      ]
+    },
+    {
+      "id": "microduck-agent-rl-lab",
+      "work_code": "CW2026112501",
+      "work_type": "tool",
+      "title": "MicroDuck Agent RL Lab",
+      "subtitle": "面向初学者的 MicroDuck 强化学习互动上手与 AI 教练实验台",
+      "authors": "南天 (jmtan25)",
+      "org": "社区成员原创工具",
+      "domain": "sim2real",
+      "year": 2026,
+      "venue": "Interactive Tool",
+      "open_source": true,
+      "tldr": "整合 MicroDuck 强化学习入门案例并引入 AI Agent 作为训练教练，支持自动奖励调整、超参搜索与训练评估，帮助具身初学者快速走通机器人 RL 训练闭环。",
+      "highlights": [
+        "集成多个 MicroDuck 强化学习入门 Demo，开箱即玩",
+        "引入 AI 教练闭环辅助奖励函数调优、超参搜索与训练诊断",
+        "持续根据群友体验反馈迭代更新"
+      ],
+      "promo_quote": "可以试着玩一下，帮助初学者上手 MicroDuck 强化学习的 Agent，内置 AI 教练做奖励调整、超参搜索和训练评估。",
+      "submitted_by": "南天",
+      "submitted_at": "2026-11-25",
+      "tags": ["强化学习", "Agent教练", "MicroDuck", "互动工具"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Live Tool", "url": "https://jmtan25.github.io/microduck-agent-rl-lab/" }
+      ]
+    },
+    {
+      "id": "fast-jepa",
+      "work_code": "CW2026112301",
+      "work_type": "paper",
+      "title": "Fast-JEPA & DynaGoal",
+      "subtitle": "避免递归展开轨迹的毫秒级 JEPA 世界模型规划框架",
+      "authors": "for you (Sofilyzia) · DeepCybo-PhysAI",
+      "org": "DeepCybo-PhysAI",
+      "domain": "world-model",
+      "year": 2026,
+      "venue": "arXiv 2026 · LeCun 转发",
+      "open_source": true,
+      "tldr": "提出「生成动作预测中间结果、比较候选只预测终点」的新型 JEPA 规划范式，将主计算复杂度从 O(NIH) 降至 O(H+NI)，规划延迟低至 10.88 ms、提速 2.41× 且成功率更高；同步提出动态目标评测 DynaGoal。",
+      "highlights": [
+        "PushT/Reacher/Cube/TwoRoom 平均成功率 96.50%，规划延迟 10.88 ms（较 INTACT 提速 2.41×）",
+        "在动态目标基准 DynaGoal 的 Shift（73.83%）与 Deadline（87.67%）任务显著领先",
+        "上线当天获 Yann LeCun 转发，数小时浏览突破 17k，论文与代码已开源"
+      ],
+      "promo_quote": "分享一下我们最近的研究工作 Fast-JEPA！让计算发生在真正需要的地方，欢迎对 Embodied AI 感兴趣的朋友交流合作！",
+      "submitted_by": "for you",
+      "submitted_at": "2026-11-23",
+      "tags": ["JEPA", "世界模型", "实时规划", "DynaGoal"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2611.25927" },
+        { "label": "Project", "url": "https://deepcybo-physai.github.io/Fast-JEPA" },
+        { "label": "GitHub", "url": "https://github.com/DeepCybo-PhysAI/Fast-JEPA" }
+      ]
+    },
+    {
+      "id": "embodied-redblack",
+      "work_code": "CW2026111701",
+      "work_type": "platform",
+      "title": "具身红黑榜 · Embodied Rank",
+      "subtitle": "具身智能与机器人公司匿名评价平台（薪资 / 氛围 / 成长）",
+      "authors": "梦落花 & 具身同行社区成员",
+      "org": "具身同行 · EmbodiedPeer",
+      "domain": "hardware",
+      "year": 2026,
+      "venue": "Community Platform",
+      "open_source": true,
+      "tldr": "面向具身智能硕博与工程师的匿名企业评价站点，按薪资待遇、工作氛围与个人成长三项 5 分制记录真实经历，好评与差评都保留理由。",
+      "highlights": [
+        "默认匿名提交，真实呈现具身机器人行业求职与实习的一手体验",
+        "支持按公司检索、多维度评分对比与社区透明审校",
+        "与具身同行主门户及 EAI Wiki 互联互通"
+      ],
+      "promo_quote": "匿名经验，公开讨论。不替公司下结论，只把真实经历摆上桌。",
+      "submitted_by": "梦落花",
+      "submitted_at": "2026-11-17",
+      "tags": ["红黑榜", "求职避坑", "行业透明", "社区平台"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Website", "url": "https://dreamfallenflowers.github.io/embodied-redblack/" },
+        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/embodied-redblack" }
       ]
     },
     {
@@ -114,31 +256,114 @@
       ]
     },
     {
-      "id": "embodied-redblack",
-      "work_code": "CW2026111701",
-      "work_type": "platform",
-      "title": "具身红黑榜 · Embodied Rank",
-      "subtitle": "具身智能与机器人公司匿名评价平台（薪资 / 氛围 / 成长）",
-      "authors": "梦落花 & 具身同行社区成员",
-      "org": "具身同行 · EmbodiedPeer",
-      "domain": "hardware",
+      "id": "locowiki",
+      "work_code": "CW2026102901",
+      "work_type": "tool",
+      "title": "LocoWiki &「训练行情」K 线工具",
+      "subtitle": "面向运控科研与备赛的开源索引站 + 像看股票一样看 TensorBoard 曲线",
+      "authors": "Lain-Ego",
+      "org": "社区成员原创开源",
+      "domain": "humanoid",
       "year": 2026,
-      "venue": "Community Platform",
+      "venue": "Open Source · Tool",
       "open_source": true,
-      "tldr": "面向具身智能硕博与工程师的匿名企业评价站点，按薪资待遇、工作氛围与个人成长三项 5 分制记录真实经历，好评与差评都保留理由。",
+      "tldr": "面向机器人运动控制科研、工程开发与比赛备赛的开放知识索引站，涵盖比赛规则、论文阅读清单与开源组件；首页内置创意彩蛋「训练行情」，可直接解析 TensorBoard tfevents 以 K 线 + 均线形式查看 reward 与误差走势。",
       "highlights": [
-        "默认匿名提交，真实呈现具身机器人行业求职与实习的一手体验",
-        "支持按公司检索、多维度评分对比与社区透明审校",
-        "与具身同行主门户及 EAI Wiki 互联互通"
+        "聚合运动控制推荐论文、比赛规则、飞书知识库与常用开源组件索引",
+        "首页内置「训练行情」工具：将 TensorBoard 曲线渲染为 K 线、MA5/10/20 与成交量",
+        "提供国内外双域名访问与 GitHub 开源仓库持续维护"
       ],
-      "promo_quote": "匿名经验，公开讨论。不替公司下结论，只把真实经历摆上桌。",
-      "submitted_by": "梦落花",
-      "submitted_at": "2026-11-17",
-      "tags": ["红黑榜", "求职避坑", "行业透明", "社区平台"],
+      "promo_quote": "训练行情：像看股票一样看训练曲线，支持读取 TensorBoard tfevents，还原你的看盘体验。",
+      "submitted_by": "Lain-Ego",
+      "submitted_at": "2026-10-29",
+      "tags": ["运控知识库", "TensorBoard", "训练可视化", "开源工具"],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Website", "url": "https://dreamfallenflowers.github.io/embodied-redblack/" },
-        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/embodied-redblack" }
+        { "label": "Website", "url": "https://locowiki.github.io/" },
+        { "label": "GitHub", "url": "https://github.com/LocoWiki/LocoWiki" }
+      ]
+    },
+    {
+      "id": "adapolicy",
+      "work_code": "CW2026102801",
+      "work_type": "open_source",
+      "title": "AdaPolicy",
+      "subtitle": "基于下一动作块预测的动作驱动前瞻机器人策略（VLA 精细操作）",
+      "authors": "h0rizon (teee000)",
+      "org": "社区成员原创开源",
+      "domain": "vla",
+      "year": 2026,
+      "venue": "Open Source · 24 ★",
+      "open_source": true,
+      "tldr": "Action-Driven Anticipatory Robot Policies via Next-Chunk Prediction：群友自研并开源的 VLA 精细操作策略模型，在双插类精细真机操作任务上完成实机验证。",
+      "highlights": [
+        "以动作驱动的前瞻机制结合 Next-Chunk Prediction 提升精细操作稳定性",
+        "群内放出真机精细操作实拍演示并直接开源完整模型代码",
+        "支持社区复现与二次魔改，欢迎 Star 与 Issue 交流"
+      ],
+      "promo_quote": "之前录的 VLA 精细操作的，自己搭的模型，刚开源😂 uu 们求一下 star！",
+      "submitted_by": "h0rizon",
+      "submitted_at": "2026-10-28",
+      "tags": ["VLA", "精细操作", "Next-Chunk", "开源模型"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/teee000/AdaPolicy" }
+      ]
+    },
+    {
+      "id": "phoenix-mwa",
+      "work_code": "CW2026102401",
+      "work_type": "model",
+      "title": "Phoenix-MWA",
+      "subtitle": "面向真机的世界-动作基础模型与预训练/后训练/RTC 部署全栈开源",
+      "authors": ".紅日. · 国科大赵冬斌老师课题组 / Anyverse-Dynamics",
+      "org": "国科大 · Anyverse-Dynamics",
+      "domain": "world-model",
+      "year": 2026,
+      "venue": "Open Source · 115+ ★",
+      "open_source": true,
+      "tldr": "面向真机部署的 World-Action 基础模型（MWA），陆续开源数据管线、Encoder 训练、预训练、后训练与 RTC 实时部署全栈代码，主打「预训练平权」。",
+      "highlights": [
+        "完整覆盖数据管线、Encoder 训练（encoder / prometheus 分支）、预训练、后训练与 RTC 真机部署",
+        "GitHub 已获 115+ Stars，并附带完整项目展示页与真机演示视频",
+        "社区公众号「具身同行」已发布专题深度解读文章"
+      ],
+      "promo_quote": "欢迎关注我们的工作呀！数据管线 / 预训练 / 后训练 / RTC 部署的代码都会开源，我们要预训练平权。",
+      "submitted_by": ".紅日.",
+      "submitted_at": "2026-10-24",
+      "tags": ["世界模型", "WAM", "真机部署", "全栈开源"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/Anyverse-Dynamics/Phoenix-MWA" },
+        { "label": "Project", "url": "https://openphoenix-team.github.io/Phoenix-pages/" }
+      ]
+    },
+    {
+      "id": "awesome-embodied-agents",
+      "work_code": "CW2026101201",
+      "work_type": "guide",
+      "title": "Awesome Embodied Agents",
+      "subtitle": "具身 Agent 论文调研集合与交互式文献库：规划、记忆与自我改进",
+      "authors": "hurica (hongboduan)",
+      "org": "社区成员原创整理",
+      "domain": "data-eval",
+      "year": 2026,
+      "venue": "Survey & Library",
+      "open_source": true,
+      "tldr": "围绕具身智能体的规划（Planning）、记忆（Memory）与自我改进（Self-Improvement）三大主线系统梳理前沿论文，配套可在线检索的交互式文献库站点。",
+      "highlights": [
+        "按规划、记忆、自我改进结构化分类，方便快速建立具身 Agent 研究脉络",
+        "提供在线交互式文献库页面与 GitHub 仓库持续更新",
+        "已作为精选调研发表于「具身同行」微信公众号"
+      ],
+      "promo_quote": "聚焦规划、记忆与自我改进的具身 Agent 论文调研集合，配套在线文献库方便查阅。",
+      "submitted_by": "hurica",
+      "submitted_at": "2026-10-12",
+      "tags": ["具身Agent", "文献库", "规划与记忆", "开源调研"],
+      "wiki_entry_id": "",
+      "links": [
+        { "label": "Library", "url": "https://hongboduan.github.io/awesome-embodied-agents/#library" },
+        { "label": "GitHub", "url": "https://github.com/hongboduan/awesome-embodied-agents" }
       ]
     }
   ]

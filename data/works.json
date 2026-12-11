@@ -1,7 +1,42 @@
 {
   "updated_at": "2026-12-11",
-  "note": "收录「具身同行」QQ 群友原创或深度参与的论文、开源模型、开源项目、工具平台、硬件真机、调研教程与竞赛方案；作者栏统一使用 QQ 昵称，大肥鱼自动捕捉含「我们的工作」的群友宣传并同步上墙。",
+  "note": "收录「具身同行」QQ 群友分享的论文、开源模型、工具平台、硬件真机、教程资料与竞赛方案；大肥鱼自动捕捉含「我们的工作」的宣传并同步上墙。",
   "works": [
+    {
+      "id": "spar",
+      "work_code": "CW202612115A5E",
+      "work_type": "paper",
+      "title": "SPAR：原生RUA走完CPT-SFT-RL全流程",
+      "subtitle": "面向原生RUA的预训练规模化全流程实践",
+      "authors": "染井吉野",
+      "org": "",
+      "domain": "vla",
+      "year": 2026,
+      "venue": "",
+      "open_source": false,
+      "tldr": "SPAR 提出覆盖 CPT、SFT、RL 的全流程方案，把预训练规模化引入原生 RUA，打通从持续预训练到监督微调再到强化学习的完整训练链路。",
+      "highlights": [
+        "覆盖 CPT-SFT-RL 三阶段的完整训练流程",
+        "面向原生 RUA，主打预训练规模化（Scaling Pretraining）",
+        "将持续预训练与强化学习串联为一体化链路"
+      ],
+      "promo_quote": "欢迎关注我们的新工作：SPAR！Scaling Pretraining for…",
+      "submitted_by": "染井吉野",
+      "submitted_at": "2026-12-11",
+      "tags": [
+        "RUA",
+        "预训练规模化",
+        "CPT-SFT-RL",
+        "强化学习"
+      ],
+      "wiki_entry_id": "",
+      "links": [
+        {
+          "label": "Link",
+          "url": "https://www.xiaohongshu.com/discovery/item/6b1bfb44000000000401abdb?app_platform=android&ignoreEngage=true&app_version=9.58.1&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CB_9zIICgmoFSdBcoC-7xOk6R9ujHeYXCyqyLK8QFJ6TM%3D&author_share=1&commentAnchorType=1&commentFeaturesOpt=0&xhsshare=QQ&shareRedId=ODZHNTY-SkA2NzUyOTgwNjgzOTk9NT85&apptime=1797000150&share_id=3c2d05dfca7b47c9b69f2bfd591119d5&share_channel=qq&track_code=AezRfhLu4sQ"
+        }
+      ]
+    },
     {
       "id": "loopengine",
       "work_code": "CW2026120601",
@@ -23,12 +58,26 @@
       "promo_quote": "只用每条 rollout 的 binary success label，不需要 value model 也不需要专家介入，代码已开源欢迎试用交流～",
       "submitted_by": "想去看日出",
       "submitted_at": "2026-12-06",
-      "tags": ["VLA", "自提升", "真机部署", "开源"],
+      "tags": [
+        "VLA",
+        "自提升",
+        "真机部署",
+        "开源"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/abs/2612.06147" },
-        { "label": "GitHub", "url": "https://github.com/BofangJia/LoopEngine" },
-        { "label": "Project", "url": "https://bofangjia.github.io/LoopEngine/" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06147"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BofangJia/LoopEngine"
+        },
+        {
+          "label": "Project",
+          "url": "https://bofangjia.github.io/LoopEngine/"
+        }
       ]
     },
     {
@@ -52,12 +101,26 @@
       "promo_quote": "代码已开源，欢迎做 IDM-based WAM 的朋友接入自己的模型试试，也欢迎批评指正！",
       "submitted_by": "想去看日出",
       "submitted_at": "2026-12-06",
-      "tags": ["世界模型", "WAM", "后训练", "真机鲁棒性"],
+      "tags": [
+        "世界模型",
+        "WAM",
+        "后训练",
+        "真机鲁棒性"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/abs/2612.06153" },
-        { "label": "GitHub", "url": "https://github.com/BofangJia/SIP" },
-        { "label": "Project", "url": "https://bofangjia.github.io/SIP/" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06153"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BofangJia/SIP"
+        },
+        {
+          "label": "Project",
+          "url": "https://bofangjia.github.io/SIP/"
+        }
       ]
     },
     {
@@ -81,10 +144,18 @@
       "promo_quote": "我们（fmc3-no1 队）在 NeurIPS 2026 RoboSynChallenge 拿下仿真 & 真机双料冠军，欢迎大家评论交流！",
       "submitted_by": "opus",
       "submitted_at": "2026-12-03",
-      "tags": ["NeurIPS", "Sim2Real", "竞赛冠军", "真机操作"],
+      "tags": [
+        "NeurIPS",
+        "Sim2Real",
+        "竞赛冠军",
+        "真机操作"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "复盘分享", "url": "https://www.xiaohongshu.com/discovery/item/6b10bf09000000002a00fd88" }
+        {
+          "label": "复盘分享",
+          "url": "https://www.xiaohongshu.com/discovery/item/6b10bf09000000002a00fd88"
+        }
       ]
     },
     {
@@ -108,10 +179,18 @@
       "promo_quote": "目前模型已经开源，欢迎大家体验项目主页中的交互式 Demo，也非常期待和社区交流讨论！",
       "submitted_by": "Sway.",
       "submitted_at": "2026-11-27",
-      "tags": ["进度模型", "Reward/Progress", "跨本体泛化", "讨论会分享"],
+      "tags": [
+        "进度模型",
+        "Reward/Progress",
+        "跨本体泛化",
+        "讨论会分享"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Project & Demo", "url": "https://primotion-ai.github.io/yuheng.github.io/" }
+        {
+          "label": "Project & Demo",
+          "url": "https://primotion-ai.github.io/yuheng.github.io/"
+        }
       ]
     },
     {
@@ -135,10 +214,18 @@
       "promo_quote": "可以试着玩一下，帮助初学者上手 MicroDuck 强化学习的 Agent，内置 AI 教练做奖励调整、超参搜索和训练评估。",
       "submitted_by": "南天",
       "submitted_at": "2026-11-25",
-      "tags": ["强化学习", "Agent教练", "MicroDuck", "互动工具"],
+      "tags": [
+        "强化学习",
+        "Agent教练",
+        "MicroDuck",
+        "互动工具"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Live Tool", "url": "https://jmtan25.github.io/microduck-agent-rl-lab/" }
+        {
+          "label": "Live Tool",
+          "url": "https://jmtan25.github.io/microduck-agent-rl-lab/"
+        }
       ]
     },
     {
@@ -162,12 +249,26 @@
       "promo_quote": "分享一下我们最近的研究工作 Fast-JEPA！让计算发生在真正需要的地方，欢迎对 Embodied AI 感兴趣的朋友交流合作！",
       "submitted_by": "for you",
       "submitted_at": "2026-11-23",
-      "tags": ["JEPA", "世界模型", "实时规划", "DynaGoal"],
+      "tags": [
+        "JEPA",
+        "世界模型",
+        "实时规划",
+        "DynaGoal"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Paper", "url": "https://arxiv.org/abs/2611.25927" },
-        { "label": "Project", "url": "https://deepcybo-physai.github.io/Fast-JEPA" },
-        { "label": "GitHub", "url": "https://github.com/DeepCybo-PhysAI/Fast-JEPA" }
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.25927"
+        },
+        {
+          "label": "Project",
+          "url": "https://deepcybo-physai.github.io/Fast-JEPA"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DeepCybo-PhysAI/Fast-JEPA"
+        }
       ]
     },
     {
@@ -191,11 +292,22 @@
       "promo_quote": "匿名经验，公开讨论。不替公司下结论，只把真实经历摆上桌。",
       "submitted_by": "梦落花",
       "submitted_at": "2026-11-17",
-      "tags": ["红黑榜", "求职避坑", "行业透明", "社区平台"],
+      "tags": [
+        "红黑榜",
+        "求职避坑",
+        "行业透明",
+        "社区平台"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Website", "url": "https://dreamfallenflowers.github.io/embodied-redblack/" },
-        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/embodied-redblack" }
+        {
+          "label": "Website",
+          "url": "https://dreamfallenflowers.github.io/embodied-redblack/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DreamFallenFlowers/embodied-redblack"
+        }
       ]
     },
     {
@@ -219,11 +331,22 @@
       "promo_quote": "知识不是孤岛，一起把它写下去——群里发「收录wiki 链接」即可自动起草校验并提 PR。",
       "submitted_by": "梦落花",
       "submitted_at": "2026-11-11",
-      "tags": ["知识库", "知识图谱", "社区共创", "开源平台"],
+      "tags": [
+        "知识库",
+        "知识图谱",
+        "社区共创",
+        "开源平台"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Website", "url": "https://dreamfallenflowers.github.io/eai-wiki/" },
-        { "label": "GitHub", "url": "https://github.com/DreamFallenFlowers/eai-wiki" }
+        {
+          "label": "Website",
+          "url": "https://dreamfallenflowers.github.io/eai-wiki/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DreamFallenFlowers/eai-wiki"
+        }
       ]
     },
     {
@@ -247,11 +370,22 @@
       "promo_quote": "训练行情：像看股票一样看训练曲线，支持读取 TensorBoard tfevents，还原你的看盘体验。",
       "submitted_by": "Lain-Ego",
       "submitted_at": "2026-10-29",
-      "tags": ["运控知识库", "TensorBoard", "训练可视化", "开源工具"],
+      "tags": [
+        "运控知识库",
+        "TensorBoard",
+        "训练可视化",
+        "开源工具"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Website", "url": "https://locowiki.github.io/" },
-        { "label": "GitHub", "url": "https://github.com/LocoWiki/LocoWiki" }
+        {
+          "label": "Website",
+          "url": "https://locowiki.github.io/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LocoWiki/LocoWiki"
+        }
       ]
     },
     {
@@ -275,10 +409,18 @@
       "promo_quote": "之前录的 VLA 精细操作的，自己搭的模型，刚开源😂 uu 们求一下 star！",
       "submitted_by": "h0rizon",
       "submitted_at": "2026-10-28",
-      "tags": ["VLA", "精细操作", "Next-Chunk", "开源模型"],
+      "tags": [
+        "VLA",
+        "精细操作",
+        "Next-Chunk",
+        "开源模型"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "GitHub", "url": "https://github.com/teee000/AdaPolicy" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/teee000/AdaPolicy"
+        }
       ]
     },
     {
@@ -302,11 +444,22 @@
       "promo_quote": "欢迎关注我们的工作呀！数据管线 / 预训练 / 后训练 / RTC 部署的代码都会开源，我们要预训练平权。",
       "submitted_by": ".紅日.",
       "submitted_at": "2026-10-24",
-      "tags": ["世界模型", "WAM", "真机部署", "全栈开源"],
+      "tags": [
+        "世界模型",
+        "WAM",
+        "真机部署",
+        "全栈开源"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "GitHub", "url": "https://github.com/Anyverse-Dynamics/Phoenix-MWA" },
-        { "label": "Project", "url": "https://openphoenix-team.github.io/Phoenix-pages/" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Anyverse-Dynamics/Phoenix-MWA"
+        },
+        {
+          "label": "Project",
+          "url": "https://openphoenix-team.github.io/Phoenix-pages/"
+        }
       ]
     },
     {
@@ -330,11 +483,22 @@
       "promo_quote": "聚焦规划、记忆与自我改进的具身 Agent 论文调研集合，配套在线文献库方便查阅。",
       "submitted_by": "hurica",
       "submitted_at": "2026-10-12",
-      "tags": ["具身Agent", "文献库", "规划与记忆", "开源调研"],
+      "tags": [
+        "具身Agent",
+        "文献库",
+        "规划与记忆",
+        "开源调研"
+      ],
       "wiki_entry_id": "",
       "links": [
-        { "label": "Library", "url": "https://hongboduan.github.io/awesome-embodied-agents/#library" },
-        { "label": "GitHub", "url": "https://github.com/hongboduan/awesome-embodied-agents" }
+        {
+          "label": "Library",
+          "url": "https://hongboduan.github.io/awesome-embodied-agents/#library"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hongboduan/awesome-embodied-agents"
+        }
       ]
     }
   ]

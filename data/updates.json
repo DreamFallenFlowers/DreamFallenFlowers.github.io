@@ -1,7 +1,18 @@
 {
   "updated_at": "2026-12-11",
-  "note": "记录「具身同行」社群的新作发布、竞赛喜报、每周线上讨论会、招聘内推、数据与仿真资源对接及社区重要里程碑。",
+  "note": "记录「具身同行」社群成员的论文发表、开源发布、竞赛夺冠与社区重要里程碑。",
   "updates": [
+    {
+      "id": "update-20261211-spar",
+      "date": "2026-12-11",
+      "date_label": "12月11日",
+      "category": "work",
+      "category_label": "论文发布",
+      "member": "染井吉野",
+      "title": "新论文发布：SPAR：原生RUA走完CPT-SFT-RL全流程",
+      "summary": "SPAR 提出覆盖 CPT、SFT、RL 的全流程方案，把预训练规模化引入原生 RUA，打通从持续预训练到监督微调再到强化学习的完整训练链路。",
+      "link": "https://dreamfallenflowers.github.io/#work=spar"
+    },
     {
       "id": "update-2026-12-11-portal",
       "date": "2026-12-11",

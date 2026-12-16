@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-16",
   "note": "收录「具身同行」QQ 群友分享的论文、开源模型、工具平台、硬件真机、教程资料与竞赛方案；大肥鱼自动捕捉含「我们的工作」的宣传并同步上墙。",
   "works": [
+    {
+      "id": "360-jepa",
+      "work_code": "CW2026121635A3",
+      "work_type": "paper",
+      "title": "360-JEPA",
+      "subtitle": "团队最新 JEPA 研究工作上线 Hugging Face",
+      "authors": "for you",
+      "org": "",
+      "domain": "world-model",
+      "year": 2026,
+      "venue": "Hugging Face Papers",
+      "open_source": false,
+      "tldr": "团队最新研究工作 360-JEPA 已上线 Hugging Face Papers，聚焦 JEPA 方向，欢迎社区关注、讨论与支持。",
+      "highlights": [
+        "团队最新研究工作 360-JEPA 已在 Hugging Face Papers 平台发布",
+        "聚焦 JEPA（联合嵌入预测架构）相关研究方向",
+        "欢迎社区关注与讨论支持"
+      ],
+      "promo_quote": "大家能帮忙Upvoted一下我们的最新工作360-JEPA吗",
+      "submitted_by": "for you",
+      "submitted_at": "2026-12-16",
+      "tags": [
+        "JEPA",
+        "World Model",
+        "Hugging Face"
+      ],
+      "wiki_entry_id": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://huggingface.co/papers/2612.22573"
+        }
+      ]
+    },
     {
       "id": "spar",
       "work_code": "CW202612115A5E",

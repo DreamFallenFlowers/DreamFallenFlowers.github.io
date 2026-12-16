@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-16",
   "note": "记录「具身同行」社群成员的论文发表、开源发布、竞赛夺冠与社区重要里程碑。",
   "updates": [
+    {
+      "id": "update-20261216-360-jepa",
+      "date": "2026-12-16",
+      "date_label": "12月16日",
+      "category": "work",
+      "category_label": "论文发布",
+      "member": "for you",
+      "title": "新论文发布：360-JEPA",
+      "summary": "团队最新研究工作 360-JEPA 已上线 Hugging Face Papers，聚焦 JEPA 方向，欢迎社区关注、讨论与支持。",
+      "link": "https://dreamfallenflowers.github.io/#work=360-jepa"
+    },
     {
       "id": "update-20261211-spar",
       "date": "2026-12-11",
